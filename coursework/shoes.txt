@@ -1,0 +1,4 @@
+1, Loafer Light, GoldStar,196,1000.0, domestic
+2, Inigo 732, Caliber,97,2800.0, domestic
+3, Lite Racer, Adidas,230,7000.0, international
+4, Air Max Dn8, Nike,218,12000.0, international
